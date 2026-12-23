@@ -1,0 +1,17 @@
+# PASTE 1998, held with PLDI 1998
+# source: https://dblp.org/db/conf/paste/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Thomas Ball {Thomas Ball Dblpcjgxbfheyb} [organizer]; Frank Tip {Frank Tip Dblpdcxfce} [organizer]; A. Michael Berman {A. Michael Berman Dblpcjxcdif} [organizer]
+@session Papers | 
+Concept Analysis - A New Framework for Program Understanding | Gregor Snelting {Gregor Snelting Dblpsxgregorsnelting}
+Experiments with Combined Analysis for Pointer Aliasing | Sean Zhang {Sean Zhang Dblphfxbff}; Barbara G. Ryder {Barbara G. Ryder Dblprxbarbaragryder}; William Landi {William Landi Dblpjcxbhab}
+OPTVIEW: A New Approach for Examining Optimized Code | Caroline Tice {Caroline Tice Dblpfdxegjf}; Susan L. Graham {Susan L. Graham Dblpdbxggeh}
+Detecting Memory Errors via Static Pointer Analysis (Preliminary Experience) | Nurit Dor {Nurit Dor Dblphcxfhba}; Michael Rodeh {Michael Rodeh Dblpjjxcige}; Shmuel Sagiv {Shmuel Sagiv Dblpsxssagiv}
+Static Slicing of Threaded Programs | Jens Krinke {Jens Krinke Dblpkxjenskrinke}
+Recovering Software Architecture from Multiple Source Code Analyses | Melissa P. Chase {Melissa P. Chase Dblpcexcdci}; Steven M. Christey {Steven M. Christey Dblpdbxfa}; David R. Harris {David R. Harris Dblpbdxdehcyb}; Alexander S. Yeh {Alexander S. Yeh Dblpbcxcegj}
+Efficient Composite Data Flow Analysis Applied to Concurrent Programs | Gleb Naumovich {Gleb Naumovich Dblpdixfcjh}; Lori A. Clarke {Lori A. Clarke Dblpcxloriaclarke}; Leon J. Osterweil {Leon J. Osterweil Dblpoxljosterweil}
+Software Visualization in the Desert Environment | Steven P. Reiss {Steven P. Reiss Dblprxstevenpreiss}
+A Lightweight Architecture for Program Execution Monitoring | Clinton L. Jeffery {Clinton L. Jeffery Dblpjxclintonljeffery}; Wenyi Zhou {Wenyi Zhou Dblpdfxeid}; Kevin Templer {Kevin Templer Dblpidxcaja}; Michael Brazell {Michael Brazell Dblpjdxbjbb}
+Visualizing the Performance of Higher-Order Programs | Oscar Waddell {Oscar Waddell Dblpjjxeice}; J. Michael Ashley {J. Michael Ashley Dblpcjxgjcb}
+An Empirical Investigation of Program Spectra | Mary Jean Harrold {Mary Jean Harrold Dblphxmaryjeanharrold}; Gregg Rothermel {Gregg Rothermel Dblpcfxghjg}; Rui Wu {Rui Wu Dblpbaxcghi}; Liu Yi {Liu Yi Dblpegxdafa}

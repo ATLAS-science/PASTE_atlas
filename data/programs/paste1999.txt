@@ -1,0 +1,18 @@
+# PASTE 1999, held with FSE 1999
+# source: https://dblp.org/db/conf/paste/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | William G. Griswold {William G. Griswold Dblpgxwilliamggriswold} [organizer]; Susan Horwitz {Susan Horwitz Dblphxsusanhorwitz} [organizer]
+@session Papers | 
+Identifying Procedural Structure in Cobol Programs | John Field {John Field Dblphcxeaed}; G. Ramalingam {G. Ramalingam Dblprxgramalingam}
+Efficient Coverage Testing Using Global Dominator Graphs | Hira Agrawal {Hira Agrawal Dblpiixdihd}
+Efficient and Precise Modeling of Exceptions for the Analysis of Java Programs | Jong-Deok Choi {Jong-Deok Choi Dblpihxbefj}; David Grove {David Grove Dblpgfxcieg}; Michael Hind {Michael Hind Dblpeaxggfc}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+Safety Analysis of Hawk in Flight Monitor | Liz Whiting {Liz Whiting Dblpfcxcij}; Mike Hill {Mike Hill Dblpcixcce}
+Equivalence Analysis: A General Technique to Improve the Efficiency of Data-flow Analyses in the Presence of Pointers | Donglin Liang {Donglin Liang Dblpjdxgigh}; Mary Jean Harrold {Mary Jean Harrold Dblphxmaryjeanharrold}
+Inter-Class Def-Use Analysis with Partial Class Representations | Amie L. Souter {Amie L. Souter Dblphixgiab}; Lori L. Pollock {Lori L. Pollock Dblppxllpollock}; Dixie Hisley {Dixie Hisley Dblpfgxbfde}
+Using Partial Order Techniques to Improve Performance of Data Flow Analysis Based Verification | Gleb Naumovich {Gleb Naumovich Dblpdixfcjh}; Lori A. Clarke {Lori A. Clarke Dblpcxloriaclarke}; Jamieson M. Cobleigh {Jamieson M. Cobleigh Dblpcxjmcobleigh}
+Physical Type Checking for C | Satish Chandra {Satish Chandra Dblpcxsatishchandra}; Thomas W. Reps {Thomas W. Reps Dblprxtwreps}
+New Type Signatures for Legacy Fortran Subroutines | Nicky Williams Preston {Nicky Williams Preston Dblpdaxgadj}
+Query by Outlines: A New Paradigm to Help Manage Programs | Francoise Balmas {Francoise Balmas Dblpadxfcbe}
+GIDTS: A Graphical Programming Environment for Prolog | Gabriella Kókai {Gabriella Kókai Dblpeixibi}; Jörg Nilson {Jörg Nilson Dblpjaxeaid}; Christian Niss {Christian Niss Dblpchxgac}
+Benefits of a Data Flow-Aware Programming Environment | Christoph Steindl {Christoph Steindl Dblpcgxefii}

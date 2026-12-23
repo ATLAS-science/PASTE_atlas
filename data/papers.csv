@@ -1,0 +1,171 @@
+edition,year,kind,title,people,session,track,programme
+1,1998,session,Organizers,,,,paste1998.txt
+1,1998,talk,Organizing committee,Thomas Ball (organizer); Frank Tip (organizer); A. Michael Berman (organizer),Organizers,,paste1998.txt
+1,1998,session,Papers,,,,paste1998.txt
+1,1998,paper,Concept Analysis - A New Framework for Program Understanding,Gregor Snelting,Papers,,paste1998.txt
+1,1998,paper,Experiments with Combined Analysis for Pointer Aliasing,Sean Zhang; Barbara G. Ryder; William Landi,Papers,,paste1998.txt
+1,1998,paper,OPTVIEW: A New Approach for Examining Optimized Code,Caroline Tice; Susan L. Graham,Papers,,paste1998.txt
+1,1998,paper,Detecting Memory Errors via Static Pointer Analysis (Preliminary Experience),Nurit Dor; Michael Rodeh; Shmuel Sagiv,Papers,,paste1998.txt
+1,1998,paper,Static Slicing of Threaded Programs,Jens Krinke,Papers,,paste1998.txt
+1,1998,paper,Recovering Software Architecture from Multiple Source Code Analyses,Melissa P. Chase; Steven M. Christey; David R. Harris; Alexander S. Yeh,Papers,,paste1998.txt
+1,1998,paper,Efficient Composite Data Flow Analysis Applied to Concurrent Programs,Gleb Naumovich; Lori A. Clarke; Leon J. Osterweil,Papers,,paste1998.txt
+1,1998,paper,Software Visualization in the Desert Environment,Steven P. Reiss,Papers,,paste1998.txt
+1,1998,paper,A Lightweight Architecture for Program Execution Monitoring,Clinton L. Jeffery; Wenyi Zhou; Kevin Templer; Michael Brazell,Papers,,paste1998.txt
+1,1998,paper,Visualizing the Performance of Higher-Order Programs,Oscar Waddell; J. Michael Ashley,Papers,,paste1998.txt
+1,1998,paper,An Empirical Investigation of Program Spectra,Mary Jean Harrold; Gregg Rothermel; Rui Wu; Liu Yi,Papers,,paste1998.txt
+2,1999,session,Organizers,,,,paste1999.txt
+2,1999,talk,Organizing committee,William G. Griswold (organizer); Susan Horwitz (organizer),Organizers,,paste1999.txt
+2,1999,session,Papers,,,,paste1999.txt
+2,1999,paper,Identifying Procedural Structure in Cobol Programs,John Field; G. Ramalingam,Papers,,paste1999.txt
+2,1999,paper,Efficient Coverage Testing Using Global Dominator Graphs,Hira Agrawal,Papers,,paste1999.txt
+2,1999,paper,Efficient and Precise Modeling of Exceptions for the Analysis of Java Programs,Jong-Deok Choi; David Grove; Michael Hind; Vivek Sarkar,Papers,,paste1999.txt
+2,1999,paper,Safety Analysis of Hawk in Flight Monitor,Liz Whiting; Mike Hill,Papers,,paste1999.txt
+2,1999,paper,Equivalence Analysis: A General Technique to Improve the Efficiency of Data-flow Analyses in the Presence of Pointers,Donglin Liang; Mary Jean Harrold,Papers,,paste1999.txt
+2,1999,paper,Inter-Class Def-Use Analysis with Partial Class Representations,Amie L. Souter; Lori L. Pollock; Dixie Hisley,Papers,,paste1999.txt
+2,1999,paper,Using Partial Order Techniques to Improve Performance of Data Flow Analysis Based Verification,Gleb Naumovich; Lori A. Clarke; Jamieson M. Cobleigh,Papers,,paste1999.txt
+2,1999,paper,Physical Type Checking for C,Satish Chandra; Thomas W. Reps,Papers,,paste1999.txt
+2,1999,paper,New Type Signatures for Legacy Fortran Subroutines,Nicky Williams Preston,Papers,,paste1999.txt
+2,1999,paper,Query by Outlines: A New Paradigm to Help Manage Programs,Francoise Balmas,Papers,,paste1999.txt
+2,1999,paper,GIDTS: A Graphical Programming Environment for Prolog,Gabriella Kókai; Jörg Nilson; Christian Niss,Papers,,paste1999.txt
+2,1999,paper,Benefits of a Data Flow-Aware Programming Environment,Christoph Steindl,Papers,,paste1999.txt
+3,2001,session,Organizers,,,,paste2001.txt
+3,2001,talk,Organizing committee,John Field (organizer); Gregor Snelting (organizer),Organizers,,paste2001.txt
+3,2001,session,Papers,,,,paste2001.txt
+3,2001,paper,Making slicing practical: the final mile (Abstract),William G. Griswold,Papers,,paste2001.txt
+3,2001,paper,An overview of BLOOM,Steven P. Reiss,Papers,,paste2001.txt
+3,2001,paper,Evaluating explicitly context-sensitive program slicing,Gagan Agrawal; Liang Guo,Papers,,paste2001.txt
+3,2001,paper,Contextual def-use associations for object aggregation,Amie L. Souter; Lori L. Pollock,Papers,,paste2001.txt
+3,2001,paper,Type-based analysis and applications,Jens Palsberg,Papers,,paste2001.txt
+3,2001,paper,vEC: virtual energy counters,Ismail Kadayif; T. Chinoda; Mahmut T. Kandemir; Narayanan Vijaykrishnan; Mary Jane Irwin; Anand Sivasubramaniam,Papers,,paste2001.txt
+3,2001,paper,"Array resizing for scientific code debugging, maintenance and reuse",Corinne Ancourt; Thi Viet Nga Nguyen,Papers,,paste2001.txt
+3,2001,paper,Static validation of dynamically generated HTML,Claus Brabrand; Anders Møller; Michael I. Schwartzbach,Papers,,paste2001.txt
+3,2001,paper,Change impact analysis for object-oriented programs,Barbara G. Ryder; Frank Tip,Papers,,paste2001.txt
+3,2001,paper,Pointer analysis: haven't we solved this problem yet?,Michael Hind,Papers,,paste2001.txt
+3,2001,paper,Program analysis for safety guarantees in a Java virtual machine written in Java,Jan-Willem Maessen; Vivek Sarkar; David Grove,Papers,,paste2001.txt
+3,2001,paper,Dynamic points-to sets: a comparison with static analyses and potential applications in program understanding and optimization,Markus Mock; Manuvir Das; Craig Chambers; Susan J. Eggers,Papers,,paste2001.txt
+3,2001,paper,Extending and evaluating flow-insenstitive and context-insensitive points-to analyses for Java,Donglin Liang; Maikel Pennings; Mary Jean Harrold,Papers,,paste2001.txt
+3,2001,paper,Economics of software verification,Gerard J. Holzmann,Papers,,paste2001.txt
+3,2001,paper,What is a class invariant?,Adam Brooks Webber,Papers,,paste2001.txt
+3,2001,paper,Detecting race conditions in large programs,Cormac Flanagan; Stephen N. Freund,Papers,,paste2001.txt
+3,2001,paper,Bebop: a path-sensitive interprocedural dataflow engine,Thomas Ball; Sriram K. Rajamani,Papers,,paste2001.txt
+4,2002,session,Organizers,,,,paste2002.txt
+4,2002,talk,Organizing committee,Matthew B. Dwyer (organizer); Jens Palsberg (organizer),Organizers,,paste2002.txt
+4,2002,session,Papers,,,,paste2002.txt
+4,2002,paper,Longitudinal program analysis,David Notkin,Papers,,paste2002.txt
+4,2002,paper,Monitoring deployed software using software tomography,James F. Bowring; Alessandro Orso; Mary Jean Harrold,Papers,,paste2002.txt
+4,2002,paper,Recompilation for debugging support in a JIT-compiler,Mustafa M. Tikir; Jeffrey K. Hollingsworth; Guei-Yuan Lueh,Papers,,paste2002.txt
+4,2002,paper,Instruction-level reverse execution for debugging,Tankut Akgul; Vincent John Mooney,Papers,,paste2002.txt
+4,2002,paper,Analysis issues for cyclone,J. Gregory Morrisett,Papers,,paste2002.txt
+4,2002,paper,STEP: a framework for the efficient encoding of general trace data,Rhodes Brown; Karel Driesen; David Eng; Laurie J. Hendren; John Jorgensen; Clark Verbrugge; Qin Wang,Papers,,paste2002.txt
+4,2002,paper,Selective path profiling,Taweesup Apiwattanapong; Mary Jean Harrold,Papers,,paste2002.txt
+4,2002,paper,Combining static and dynamic data in code visualization,David Eng,Papers,,paste2002.txt
+4,2002,paper,"How to write system-specific, static checkers in metal",Benjamin Chelf; Dawson R. Engler; Seth Hallem,Papers,,paste2002.txt
+4,2002,paper,Using the observer design pattern for implementation of data flow analyses,Gleb Naumovich,Papers,,paste2002.txt
+4,2002,paper,Flow equations as a generic programming tool for manipulation of attributed graphs,John Howard Eli Fiskio-Lasseter; Michal Young,Papers,,paste2002.txt
+4,2002,paper,The code of many colors: relating threads to code and shared state,Dean F. Sutherland; Aaron Greenhouse; William L. Scherlis,Papers,,paste2002.txt
+5,2004,session,Organizers,,,,paste2004.txt
+5,2004,talk,Organizing committee,Cormac Flanagan (organizer); Andreas Zeller (organizer),Organizers,,paste2004.txt
+5,2004,session,Papers,,,,paste2004.txt
+5,2004,paper,Invited Talk: JML framed!,Gary T. Leavens,Papers,,paste2004.txt
+5,2004,paper,Resolving and applying constraint queries on context-sensitive analyses,James R. Ezick,Papers,,paste2004.txt
+5,2004,paper,Validation of assembler programs for DSPs: a static analyzer,Matthieu Martel,Papers,,paste2004.txt
+5,2004,paper,Evaluating the imprecision of static analysis,Atanas Rountev; Scott Kagan; Michael Gibas,Papers,,paste2004.txt
+5,2004,paper,An improved slicer for Java,Christian Hammer; Gregor Snelting,Papers,,paste2004.txt
+5,2004,paper,Dynamically inferring temporal properties,Jinlin Yang; David Evans,Papers,,paste2004.txt
+5,2004,paper,The design and implementation of FIT: a flexible instrumentation toolkit,Bruno De Bus; Dominique Chanet; Bjorn De Sutter; Ludo Van Put; Koen De Bosschere,Papers,,paste2004.txt
+5,2004,paper,Invited Talk Static and dynamic analysis: synergy and duality,Michael D. Ernst,Papers,,paste2004.txt
+5,2004,paper,"Invited Talk: ""Model checking"" software with VeriSoft",Patrice Godefroid,Papers,,paste2004.txt
+5,2004,paper,Efficient field-sensitive pointer analysis for C,David J. Pearce; Paul H. J. Kelly; Chris Hankin,Papers,,paste2004.txt
+5,2004,paper,Importance of heap specialization in pointer analysis,Erik M. Nystrom; Hong-Seok Kim; Wen-mei W. Hwu,Papers,,paste2004.txt
+5,2004,paper,Mock object creation for test factoring,David Saff; Michael D. Ernst,Papers,,paste2004.txt
+5,2004,paper,Elided conditionals,Manos Renieris; Sébastien Chan-Tin; Steven P. Reiss,Papers,,paste2004.txt
+6,2005,session,Organizers,,,,paste2005.txt
+6,2005,talk,Organizing committee,Michael D. Ernst (organizer); Thomas P. Jensen (organizer),Organizers,,paste2005.txt
+6,2005,session,Papers,,,,paste2005.txt
+6,2005,paper,PASTE at Microsoft,Manuvir Das,Papers,,paste2005.txt
+6,2005,paper,An empirical framework for comparing effectiveness of testing and property-based formal analysis,Jeremy S. Bradbury; James R. Cordy; Jürgen Dingel,Papers,,paste2005.txt
+6,2005,paper,Evaluating the impact of context-sensitivity on Andersen's algorithm for Java programs,Donglin Liang; Maikel Pennings; Mary Jean Harrold,Papers,,paste2005.txt
+6,2005,paper,Evaluating and tuning a static analysis to find null pointer bugs,David Hovemeyer; Jaime Spacco; William W. Pugh,Papers,,paste2005.txt
+6,2005,paper,Link-time static analysis for efficient separate compilation of object-oriented languages,Jean Privat; Roland Ducournau,Papers,,paste2005.txt
+6,2005,paper,Low overhead program monitoring and profiling,Naveen Kumar; Bruce R. Childers; Mary Lou Soffa,Papers,,paste2005.txt
+6,2005,paper,A concept analysis inspired greedy algorithm for test suite minimization,Sriraman Tallam; Neelam Gupta,Papers,,paste2005.txt
+6,2005,paper,MonDe: safe updating through monitored deployment of new component versions,Jonathan E. Cook; Alessandro Orso,Papers,,paste2005.txt
+6,2005,paper,Making distributed systems secure with program analysis and transformation,Andrew C. Myers,Papers,,paste2005.txt
+6,2005,paper,Invariants and state in testing and formal methods,Dick Hamlet,Papers,,paste2005.txt
+6,2005,paper,Symbolic path simulation in path-sensitive dataflow analysis,Hari Hampapuram; Yue Yang; Manuvir Das,Papers,,paste2005.txt
+6,2005,paper,SableSpMT: a software framework for analysing speculative multithreading in Java,Christopher J. F. Pickett; Clark Verbrugge,Papers,,paste2005.txt
+6,2005,paper,Representation-independent program analysis,Michelle Mills Strout; John M. Mellor-Crummey; Paul D. Hovland,Papers,,paste2005.txt
+6,2005,paper,LANCET: a nifty code editing tool,Ludo Van Put; Bjorn De Sutter; Matias Madou; Bruno De Bus; Dominique Chanet; Kristof Smits; Koen De Bosschere,Papers,,paste2005.txt
+6,2005,paper,Weakest-precondition of unstructured programs,Michael Barnett; K. Rustan M. Leino,Papers,,paste2005.txt
+6,2005,paper,String analysis for x86 binaries,Mihai Christodorescu; Nicholas Kidd; Wen-Han Goh,Papers,,paste2005.txt
+6,2005,paper,Static control-flow analysis for reverse engineering of UML sequence diagrams,Atanas Rountev; Olga Volgin; Miriam Reddoch,Papers,,paste2005.txt
+6,2005,paper,Generalizing symbolic execution to library classes,Sarfraz Khurshid; Yuk Lai Suen,Papers,,paste2005.txt
+6,2005,paper,Automatically generating refactorings to support API evolution,Jeff H. Perkins,Papers,,paste2005.txt
+7,2007,session,Organizers,,,,paste2007.txt
+7,2007,talk,Organizing committee,Manuvir Das (organizer); Dan Grossman (organizer),Organizers,,paste2007.txt
+7,2007,session,Papers,,,,paste2007.txt
+7,2007,paper,Evaluating static analysis defect warnings on production software,Nathaniel Ayewah; William W. Pugh; J. David Morgenthaler; John Penix; YuQian Zhou,Papers,,paste2007.txt
+7,2007,paper,"Finding more null pointer bugs, but not too many",David Hovemeyer; William W. Pugh,Papers,,paste2007.txt
+7,2007,paper,Introducing natural language program analysis,Lori L. Pollock; K. Vijay-Shanker; David C. Shepherd; Emily Hill; Zachary P. Fry; Kishen Maloor,Papers,,paste2007.txt
+7,2007,paper,Interstatement must aliases for data dependence analysis of heap locations,Ju Qian; Baowen Xu; Hongbo Min,Papers,,paste2007.txt
+7,2007,paper,Light context-sensitive points-to analysis for java,Ana L. Milanova,Papers,,paste2007.txt
+7,2007,paper,Heap analysis in the presence of collection libraries,Mark Marron; Darko Stefanovic; Manuel V. Hermenegildo; Deepak Kapur,Papers,,paste2007.txt
+7,2007,paper,Comparing call graphs,Ondrej Lhoták,Papers,,paste2007.txt
+7,2007,paper,An overview of the saturn project,Alex Aiken; Suhabe Bugrara; Isil Dillig; Thomas Dillig; Brian Hackett; Peter Hawkins,Papers,,paste2007.txt
+7,2007,paper,Case study: supplementing program analysis with natural language analysis to improve a reverse engineering task,David C. Shepherd; Lori L. Pollock; K. Vijay-Shanker,Papers,,paste2007.txt
+7,2007,paper,Discovering accurate interclass test dependences,Weilei Zhang; Barbara G. Ryder,Papers,,paste2007.txt
+7,2007,paper,Refining buffer overflow detection via demand-driven path-sensitive analysis,Wei Le; Mary Lou Soffa,Papers,,paste2007.txt
+7,2007,paper,AWE: improving software analysis through modular integration of static and dynamic analyses,Ruben E. Brown,Papers,,paste2007.txt
+7,2007,paper,Dynamic purity analysis for java programs,Haiying Xu; Christopher J. F. Pickett; Clark Verbrugge,Papers,,paste2007.txt
+7,2007,paper,Improving software quality with static analysis,Jeffrey S. Foster; Michael W. Hicks; William W. Pugh,Papers,,paste2007.txt
+7,2007,paper,Enforcing and validating user-defined programming disciplines,Brian Chin; Daniel Marino; Shane Markstrum; Todd D. Millstein,Papers,,paste2007.txt
+8,2008,session,Organizers,,,,paste2008.txt
+8,2008,talk,Organizing committee,Shriram Krishnamurthi (organizer); Michal Young (organizer),Organizers,,paste2008.txt
+8,2008,session,Papers,,,,paste2008.txt
+8,2008,paper,Program analysis for compiler validation,Anna Zaks; Amir Pnueli,Papers,,paste2008.txt
+8,2008,paper,Java memory model aware software validation,Arnab De; Abhik Roychoudhury; Deepak D'Souza,Papers,,paste2008.txt
+8,2008,paper,Elyze: enabling safe parallelism in event-driven servers,Kiran Pamnany; John Jannotti,Papers,,paste2008.txt
+8,2008,paper,A field study in static extraction of runtime architectures,Marwan Abi-Antoun; Jonathan Aldrich,Papers,,paste2008.txt
+8,2008,paper,Specification mining of symbolic scenario-based models,David Lo; Shahar Maoz,Papers,,paste2008.txt
+8,2008,paper,A non-null annotation inferencer for Java bytecode,Laurent Hubert,Papers,,paste2008.txt
+8,2008,paper,"Sharing analysis of arrays, collections, and recursive structures",Mark Marron; Mario Méndez-Lojo; Manuel V. Hermenegildo; Darko Stefanovic; Deepak Kapur,Papers,,paste2008.txt
+8,2008,paper,Static analysis for inference of explicit information flow,Yin Liu; Ana L. Milanova,Papers,,paste2008.txt
+8,2008,paper,Path projection for user-centered static analysis tools,Yit Phang Khoo; Jeffrey S. Foster; Michael W. Hicks; Vibha Sazawal,Papers,,paste2008.txt
+8,2008,paper,Addressing common crosscutting problems with Arcum,Macneil Shonle; William G. Griswold; Sorin Lerner,Papers,,paste2008.txt
+8,2008,paper,XFindBugs: eXtended FindBugs for AspectJ,Haihao Shen; Sai Zhang; Jianjun Zhao; Jianhong Fang; Shiyuan Yao,Papers,,paste2008.txt
+8,2008,paper,Effective identification of failure-inducing changes: a hybrid approach,Sai Zhang; Yu Lin; Zhongxian Gu; Jianjun Zhao,Papers,,paste2008.txt
+8,2008,paper,Towards a more efficient static software change impact analysis method,Mohammad-Amin Jashki; Reza Zafarani; Ebrahim Bagheri,Papers,,paste2008.txt
+9,2010,session,Organizers,,,,paste2010.txt
+9,2010,talk,Organizing committee,Sorin Lerner (organizer); Atanas Rountev (organizer),Organizers,,paste2010.txt
+9,2010,session,Papers,,,,paste2010.txt
+9,2010,paper,The RoadRunner dynamic analysis framework for concurrent programs,Cormac Flanagan; Stephen N. Freund,Papers,,paste2010.txt
+9,2010,paper,"Visualizing threads, transactions and tasks",Steven P. Reiss; Suman Karumuri,Papers,,paste2010.txt
+9,2010,paper,Opportunities for concurrent dynamic analysis with explicit inter-core communication,Jungwoo Ha; Stephen P. Crago,Papers,,paste2010.txt
+9,2010,paper,Extracting compiler provenance from program binaries,Nathan E. Rosenblum; Barton P. Miller; Xiaojin Zhu,Papers,,paste2010.txt
+9,2010,paper,Packrat parsers can handle practical grammars in mostly constant space,Kota Mizushima; Atusi Maeda; Yoshinori Yamaguchi,Papers,,paste2010.txt
+9,2010,paper,Interprocedural induction variable analysis based on interprocedural SSA form IR,Silvian Calman; Jianwen Zhu,Papers,,paste2010.txt
+9,2010,paper,Property-aware program sampling,Harish Narayanappa; Mukul S. Bansal; Hridesh Rajan,Papers,,paste2010.txt
+9,2010,paper,Coherent dependence clusters,Syed S. Islam; Jens Krinke; David W. Binkley; Mark Harman,Papers,,paste2010.txt
+9,2010,paper,Towards a unified fault-detection benchmark,Suzanna Schmeelk,Papers,,paste2010.txt
+9,2010,paper,Null dereference analysis in practice,Nathaniel Ayewah; William W. Pugh,Papers,,paste2010.txt
+9,2010,paper,Expect the unexpected: error code mismatches between documentation and the real world,Cindy Rubio-González; Ben Liblit,Papers,,paste2010.txt
+9,2010,paper,Learning universal probabilistic models for fault localization,Min Feng; Rajiv Gupta,Papers,,paste2010.txt
+10,2011,session,Organizers,,,,paste2011.txt
+10,2011,talk,Organizing committee,Jeff Foster (organizer); Lori L. Pollock (organizer),Organizers,,paste2011.txt
+10,2011,session,Papers,,,,paste2011.txt
+10,2011,paper,Labeling library functions in stripped binaries,Emily R. Jacobson; Nathan E. Rosenblum; Barton P. Miller,Papers,,paste2011.txt
+10,2011,paper,"Anywhere, any-time binary instrumentation",Andrew R. Bernat; Barton P. Miller,Papers,,paste2011.txt
+10,2011,paper,"Towards systematic, comprehensive trace generation for behavioral pattern detection through symbolic execution",Markus von Detten,Papers,,paste2011.txt
+10,2011,paper,An evaluation of change-based coverage criteria,Marc Fisher II; Jan Wloka; Frank Tip; Barbara G. Ryder; Alexander Luchansky,Papers,,paste2011.txt
+10,2011,paper,Locating failure-inducing environment changes,Dawei Qi; Minh Ngoc Ngo; Tao Sun; Abhik Roychoudhury,Papers,,paste2011.txt
+10,2011,paper,Assessing modularity via usage changes,Yana Momchilova Mileva; Andreas Zeller,Papers,,paste2011.txt
+11,2013,session,Organizers,,,,paste2013.txt
+11,2013,talk,Organizing committee,Stephen N. Freund (organizer); Corina S. Pasareanu (organizer),Organizers,,paste2013.txt
+11,2013,session,Papers,,,,paste2013.txt
+11,2013,paper,Automated inference of atomic sets for safe concurrent execution,Peter Dinges; Minas Charalambides; Gul Agha,Papers,,paste2013.txt
+11,2013,paper,A comprehensive toolchain for workload characterization across JVM languages,Aibek Sarimbekov; Andreas Sewe; Stephen Kell; Yudi Zheng; Walter Binder; Lubomír Bulej; Danilo Ansaloni,Papers,,paste2013.txt
+11,2013,paper,ShadowData: shadowing heap objects in Java,Matej Vitásek; Walter Binder; Matthias Hauswirth,Papers,,paste2013.txt
+11,2013,paper,Automatically mining program build information via signature matching,Charng-Da Lu,Papers,,paste2013.txt
+11,2013,paper,Exploring program phases for statistical bug localization,Varun Modi; Subhajit Roy; Sanjeev K. Aggarwal,Papers,,paste2013.txt
+11,2013,paper,A proper performance evaluation system that summarizes code placement effects,Masahiro Yasugi; Yuki Matsuda; Tomoharu Ugawa,Papers,,paste2013.txt
+11,2013,paper,Increasing human-tool interaction via the web,Thomas Ball; Peli de Halleux; Nikhil Swamy; Daan Leijen,Papers,,paste2013.txt

@@ -1,0 +1,25 @@
+# PASTE 2005, held with FSE 2005
+# source: https://dblp.org/db/conf/paste/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Michael D. Ernst {Michael D. Ernst Dblpexmdernst} [organizer]; Thomas P. Jensen {Thomas P. Jensen Dblpgjxeebi} [organizer]
+@session Papers | 
+PASTE at Microsoft | Manuvir Das {Manuvir Das Dblpdxmanuvirdas}
+An empirical framework for comparing effectiveness of testing and property-based formal analysis | Jeremy S. Bradbury {Jeremy S. Bradbury Dblpecxjdc}; James R. Cordy {James R. Cordy Dblpcxjamesrcordy}; Jürgen Dingel {Jürgen Dingel Dblpcaxdeea}
+Evaluating the impact of context-sensitivity on Andersen's algorithm for Java programs | Donglin Liang {Donglin Liang Dblpjdxgigh}; Maikel Pennings {Maikel Pennings Dblpgfxfaig}; Mary Jean Harrold {Mary Jean Harrold Dblphxmaryjeanharrold}
+Evaluating and tuning a static analysis to find null pointer bugs | David Hovemeyer {David Hovemeyer Dblpigxdjab}; Jaime Spacco {Jaime Spacco Dblpghxdhj}; William W. Pugh {William W. Pugh Dblppxwilliampugh}
+Link-time static analysis for efficient separate compilation of object-oriented languages | Jean Privat {Jean Privat Dblpicxhec}; Roland Ducournau {Roland Ducournau Dblpajxedai}
+Low overhead program monitoring and profiling | Naveen Kumar {Naveen Kumar Dblphixcjjgyc}; Bruce R. Childers {Bruce R. Childers Dblpaaxjb}; Mary Lou Soffa {Mary Lou Soffa Dblpsxmarylousoffa}
+A concept analysis inspired greedy algorithm for test suite minimization | Sriraman Tallam {Sriraman Tallam Dblpeaxgfgh}; Neelam Gupta {Neelam Gupta Dblpjbxffgd}
+MonDe: safe updating through monitored deployment of new component versions | Jonathan E. Cook {Jonathan E. Cook Dblpfcxeacb}; Alessandro Orso {Alessandro Orso Dblpdfxiaf}
+Making distributed systems secure with program analysis and transformation | Andrew C. Myers {Andrew C. Myers Dblpmxandrewcmyers}
+Invariants and state in testing and formal methods | Dick Hamlet {Dick Hamlet Dblpjixgage}
+Symbolic path simulation in path-sensitive dataflow analysis | Hari Hampapuram {Hari Hampapuram Dblpdgxffbd}; Yue Yang {Yue Yang Dblpfexgbhj}; Manuvir Das {Manuvir Das Dblpdxmanuvirdas}
+SableSpMT: a software framework for analysing speculative multithreading in Java | Christopher J. F. Pickett {Christopher J. F. Pickett Dblpifxdcbe}; Clark Verbrugge {Clark Verbrugge Dblpvxclarkverbrugge}
+Representation-independent program analysis | Michelle Mills Strout {Michelle Mills Strout Dblpagxcj}; John M. Mellor-Crummey {John M. Mellor-Crummey Dblpmxjmmellorcrummey}; Paul D. Hovland {Paul D. Hovland Dblphjxdbed}
+LANCET: a nifty code editing tool | Ludo Van Put {Ludo Van Put Dblphcxdcce}; Bjorn De Sutter {Bjorn De Sutter Dblpiaxfbbb}; Matias Madou {Matias Madou Dblpegxfhag}; Bruno De Bus {Bruno De Bus Dblpagxfaec}; Dominique Chanet {Dominique Chanet Dblpbhxfbbe}; Kristof Smits {Kristof Smits Dblpfixfefa}; Koen De Bosschere {Koen De Bosschere Dblpbxkoenraaddebosschere}
+Weakest-precondition of unstructured programs | Michael Barnett {Michael Barnett Dblpgjxcfbhyb}; K. Rustan M. Leino {K. Rustan M. Leino Dblplxkrmleino}
+String analysis for x86 binaries | Mihai Christodorescu {Mihai Christodorescu Dblpgexejjd}; Nicholas Kidd {Nicholas Kidd Dblpbcxbiie}; Wen-Han Goh {Wen-Han Goh Dblpbbxefej}
+Static control-flow analysis for reverse engineering of UML sequence diagrams | Atanas Rountev {Atanas Rountev Dblpidxbebc}; Olga Volgin {Olga Volgin Dblpgjxbfhg}; Miriam Reddoch {Miriam Reddoch Dblpcgxjid}
+Generalizing symbolic execution to library classes | Sarfraz Khurshid {Sarfraz Khurshid Dblpkxsarfrazkhurshid}; Yuk Lai Suen {Yuk Lai Suen Dblpifxcabj}
+Automatically generating refactorings to support API evolution | Jeff H. Perkins {Jeff H. Perkins Dblpcexjhc}

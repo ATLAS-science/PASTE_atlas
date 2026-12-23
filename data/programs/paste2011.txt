@@ -1,0 +1,12 @@
+# PASTE 2011 (10th PASTE), held with FSE 2011
+# source: https://dblp.org/db/conf/paste/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jeff Foster {Jeff Foster Dblpgjxfabg} [organizer]; Lori L. Pollock {Lori L. Pollock Dblppxllpollock} [organizer]
+@session Papers | 
+Labeling library functions in stripped binaries | Emily R. Jacobson {Emily R. Jacobson Dblpagxbajci}; Nathan E. Rosenblum {Nathan E. Rosenblum Dblpejxceha}; Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller}
+Anywhere, any-time binary instrumentation | Andrew R. Bernat {Andrew R. Bernat Dblpgaxdii}; Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller}
+Towards systematic, comprehensive trace generation for behavioral pattern detection through symbolic execution | Markus von Detten {Markus von Detten Dblpbaxchbb}
+An evaluation of change-based coverage criteria | Marc Fisher II {Marc Fisher II Dblpbexcbhc}; Jan Wloka {Jan Wloka Dblpccxgbge}; Frank Tip {Frank Tip Dblpdcxfce}; Barbara G. Ryder {Barbara G. Ryder Dblprxbarbaragryder}; Alexander Luchansky {Alexander Luchansky Dblpfixbbeah}
+Locating failure-inducing environment changes | Dawei Qi {Dawei Qi Dblphcxhcfc}; Minh Ngoc Ngo {Minh Ngoc Ngo Dblpgdxbic}; Tao Sun {Tao Sun Dblphexdfja}; Abhik Roychoudhury {Abhik Roychoudhury Dblpaexfiie}
+Assessing modularity via usage changes | Yana Momchilova Mileva {Yana Momchilova Mileva Dblpcixidhg}; Andreas Zeller {Andreas Zeller Dblpzxandreaszeller}

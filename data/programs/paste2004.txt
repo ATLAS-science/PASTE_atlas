@@ -1,0 +1,19 @@
+# PASTE 2004, held with PLDI 2004
+# source: https://dblp.org/db/conf/paste/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan} [organizer]; Andreas Zeller {Andreas Zeller Dblpzxandreaszeller} [organizer]
+@session Papers | 
+Invited Talk: JML framed! | Gary T. Leavens {Gary T. Leavens Dblpggxchff}
+Resolving and applying constraint queries on context-sensitive analyses | James R. Ezick {James R. Ezick Dblpgdxghdd}
+Validation of assembler programs for DSPs: a static analyzer | Matthieu Martel {Matthieu Martel Dblpicxdhde}
+Evaluating the imprecision of static analysis | Atanas Rountev {Atanas Rountev Dblpidxbebc}; Scott Kagan {Scott Kagan Dblpdexejhe}; Michael Gibas {Michael Gibas Dblpdfxeadj}
+An improved slicer for Java | Christian Hammer {Christian Hammer Dblphxchristianhammerb}; Gregor Snelting {Gregor Snelting Dblpsxgregorsnelting}
+Dynamically inferring temporal properties | Jinlin Yang {Jinlin Yang Dblpgixfffg}; David Evans {David Evans Dblpexdavidevans}
+The design and implementation of FIT: a flexible instrumentation toolkit | Bruno De Bus {Bruno De Bus Dblpagxfaec}; Dominique Chanet {Dominique Chanet Dblpbhxfbbe}; Bjorn De Sutter {Bjorn De Sutter Dblpiaxfbbb}; Ludo Van Put {Ludo Van Put Dblphcxdcce}; Koen De Bosschere {Koen De Bosschere Dblpbxkoenraaddebosschere}
+Invited Talk Static and dynamic analysis: synergy and duality | Michael D. Ernst {Michael D. Ernst Dblpexmdernst}
+Invited Talk: "Model checking" software with VeriSoft | Patrice Godefroid {Patrice Godefroid Dblpcaxbgdj}
+Efficient field-sensitive pointer analysis for C | David J. Pearce {David J. Pearce Dblppxdavidjpearce}; Paul H. J. Kelly {Paul H. J. Kelly Dblpgaxhdc}; Chris Hankin {Chris Hankin Dblphxchrishankin}
+Importance of heap specialization in pointer analysis | Erik M. Nystrom {Erik M. Nystrom Dblpcbxdbeg}; Hong-Seok Kim {Hong-Seok Kim Dblpiixfcg}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+Mock object creation for test factoring | David Saff {David Saff Dblpgixeeja}; Michael D. Ernst {Michael D. Ernst Dblpexmdernst}
+Elided conditionals | Manos Renieris {Manos Renieris Dblpaaxbdde}; Sébastien Chan-Tin {Sébastien Chan-Tin Dblpefxfacc}; Steven P. Reiss {Steven P. Reiss Dblprxstevenpreiss}

@@ -1,0 +1,13 @@
+# One row per edition of PASTE. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	1998	0	pldi	June 16, 1998	Montreal, Canada	https://dblp.org/db/conf/paste/
+2	1999	0	fse	September 6, 1999	Toulouse, France	https://dblp.org/db/conf/paste/
+3	2001	0	pldi	June 18-19, 2001	Snowbird, UT, USA	https://dblp.org/db/conf/paste/
+4	2002	0	fse	November 18-19, 2002	Charleston, SC, USA	https://dblp.org/db/conf/paste/
+5	2004	0	pldi	June 7-8, 2004	Washington, DC, USA	https://dblp.org/db/conf/paste/
+6	2005	0	fse	September 5-6, 2005	Lisbon, Portugal	https://dblp.org/db/conf/paste/
+7	2007	7	pldi	June 13-14, 2007	San Diego, CA, USA	https://dblp.org/db/conf/paste/
+8	2008	8	fse	November 9-10, 2008	Atlanta, GA, USA	https://dblp.org/db/conf/paste/
+9	2010	9	pldi	June 5-6, 2010	Toronto, Canada	https://dblp.org/db/conf/paste/
+10	2011	10	fse	September 5-9, 2011	Szeged, Hungary	https://dblp.org/db/conf/paste/
+11	2013	0	pldi	June 20, 2013	Seattle, WA, USA	https://dblp.org/db/conf/paste/

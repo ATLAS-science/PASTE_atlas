@@ -1,0 +1,13 @@
+# PASTE 2013, held with PLDI 2013
+# source: https://dblp.org/db/conf/paste/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Stephen N. Freund {Stephen N. Freund Dblpjdxcagf} [organizer]; Corina S. Pasareanu {Corina S. Pasareanu Dblpadxedgi} [organizer]
+@session Papers | 
+Automated inference of atomic sets for safe concurrent execution | Peter Dinges {Peter Dinges Dblpfixbbfae}; Minas Charalambides {Minas Charalambides Dblpcfxhbbi}; Gul Agha {Gul Agha Dblpaxgulaagha}
+A comprehensive toolchain for workload characterization across JVM languages | Aibek Sarimbekov {Aibek Sarimbekov Dblpgjxbadcc}; Andreas Sewe {Andreas Sewe Dblpeaxbchf}; Stephen Kell {Stephen Kell Dblpaexeia}; Yudi Zheng {Yudi Zheng Dblphaxbbbdf}; Walter Binder {Walter Binder Dblpafxdgjf}; Lubomír Bulej {Lubomír Bulej Dblpcaxiei}; Danilo Ansaloni {Danilo Ansaloni Dblpbgxjjd}
+ShadowData: shadowing heap objects in Java | Matej Vitásek {Matej Vitásek Dblpbcdxffie}; Walter Binder {Walter Binder Dblpafxdgjf}; Matthias Hauswirth {Matthias Hauswirth Dblphxmatthiashauswirth}
+Automatically mining program build information via signature matching | Charng-Da Lu {Charng-Da Lu Dblpbcgxegbb}
+Exploring program phases for statistical bug localization | Varun Modi {Varun Modi Dblpbdjxbeff}; Subhajit Roy {Subhajit Roy Dblpjfxgcb}; Sanjeev K. Aggarwal {Sanjeev K. Aggarwal Dblpfjxbijb}
+A proper performance evaluation system that summarizes code placement effects | Masahiro Yasugi {Masahiro Yasugi Dblpghxbbha}; Yuki Matsuda {Yuki Matsuda Dblpjixeciiyg}; Tomoharu Ugawa {Tomoharu Ugawa Dblpiixchhb}
+Increasing human-tool interaction via the web | Thomas Ball {Thomas Ball Dblpcjgxbfheyb}; Peli de Halleux {Peli de Halleux Dblpdhxdeah}; Nikhil Swamy {Nikhil Swamy Dblpbbxffgi}; Daan Leijen {Daan Leijen Dblplxdaanleijen}
