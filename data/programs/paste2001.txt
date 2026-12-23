@@ -1,0 +1,23 @@
+# PASTE 2001, held with PLDI 2001
+# source: https://dblp.org/db/conf/paste/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | John Field {John Field Dblphcxeaed} [organizer]; Gregor Snelting {Gregor Snelting Dblpsxgregorsnelting} [organizer]
+@session Papers | 
+Making slicing practical: the final mile (Abstract) | William G. Griswold {William G. Griswold Dblpgxwilliamggriswold}
+An overview of BLOOM | Steven P. Reiss {Steven P. Reiss Dblprxstevenpreiss}
+Evaluating explicitly context-sensitive program slicing | Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}; Liang Guo {Liang Guo Dblpfcxciad}
+Contextual def-use associations for object aggregation | Amie L. Souter {Amie L. Souter Dblphixgiab}; Lori L. Pollock {Lori L. Pollock Dblppxllpollock}
+Type-based analysis and applications | Jens Palsberg {Jens Palsberg Dblppxjpalsberg}
+vEC: virtual energy counters | Ismail Kadayif {Ismail Kadayif Dblpejxdbgi}; T. Chinoda {T. Chinoda Dblphixcbh}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Narayanan Vijaykrishnan {Narayanan Vijaykrishnan Dblpvxnarayananvijaykrishnan}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}; Anand Sivasubramaniam {Anand Sivasubramaniam Dblphcxddfg}
+Array resizing for scientific code debugging, maintenance and reuse | Corinne Ancourt {Corinne Ancourt Dblpeaxegce}; Thi Viet Nga Nguyen {Thi Viet Nga Nguyen Dblpbbixbjcbyb}
+Static validation of dynamically generated HTML | Claus Brabrand {Claus Brabrand Dblpgbxgche}; Anders Møller {Anders Møller Dblpffxghdj}; Michael I. Schwartzbach {Michael I. Schwartzbach Dblpsxmichaelischwartzbach}
+Change impact analysis for object-oriented programs | Barbara G. Ryder {Barbara G. Ryder Dblprxbarbaragryder}; Frank Tip {Frank Tip Dblpdcxfce}
+Pointer analysis: haven't we solved this problem yet? | Michael Hind {Michael Hind Dblpeaxggfc}
+Program analysis for safety guarantees in a Java virtual machine written in Java | Jan-Willem Maessen {Jan-Willem Maessen Dblpiaxcfdh}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}; David Grove {David Grove Dblpgfxcieg}
+Dynamic points-to sets: a comparison with static analyses and potential applications in program understanding and optimization | Markus Mock {Markus Mock Dblpadxfaab}; Manuvir Das {Manuvir Das Dblpdxmanuvirdas}; Craig Chambers {Craig Chambers Dblpcxcraigchambers}; Susan J. Eggers {Susan J. Eggers Dblpexsjeggers}
+Extending and evaluating flow-insenstitive and context-insensitive points-to analyses for Java | Donglin Liang {Donglin Liang Dblpjdxgigh}; Maikel Pennings {Maikel Pennings Dblpgfxfaig}; Mary Jean Harrold {Mary Jean Harrold Dblphxmaryjeanharrold}
+Economics of software verification | Gerard J. Holzmann {Gerard J. Holzmann Dblphxgerardjholzmann}
+What is a class invariant? | Adam Brooks Webber {Adam Brooks Webber Dblpjdxeijc}
+Detecting race conditions in large programs | Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}; Stephen N. Freund {Stephen N. Freund Dblpjdxcagf}
+Bebop: a path-sensitive interprocedural dataflow engine | Thomas Ball {Thomas Ball Dblpcjgxbfheyb}; Sriram K. Rajamani {Sriram K. Rajamani Dblprxsriramkrajamani}

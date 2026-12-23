@@ -1,0 +1,22 @@
+# Settings of the PASTE atlas. Read by tools/build_atlas.py.
+id: paste
+short: "PASTE"
+name: "ACM SIGPLAN-SIGSOFT Workshop on Program Analysis for Software Tools and Engineering"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/PASTE_atlas
+site: https://atlas-science.github.io/PASTE_atlas/
+intro: >-
+  Every circle is a person who took part in PASTE, the ACM SIGPLAN-SIGSOFT Workshop on Program Analysis for Software Tools and Engineering:
+  a workshop on tools that study programs: they find mistakes, or show how a program works.
+  It met in turn with PLDI and with FSE, a conference on software engineering.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers and the names of the chairs come from dblp (https://dblp.org/db/conf/paste/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the talks without a paper.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

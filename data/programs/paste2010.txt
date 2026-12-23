@@ -1,0 +1,18 @@
+# PASTE 2010 (9th PASTE), held with PLDI 2010
+# source: https://dblp.org/db/conf/paste/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Sorin Lerner {Sorin Lerner Dblpbbxdgee} [organizer]; Atanas Rountev {Atanas Rountev Dblpidxbebc} [organizer]
+@session Papers | 
+The RoadRunner dynamic analysis framework for concurrent programs | Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}; Stephen N. Freund {Stephen N. Freund Dblpjdxcagf}
+Visualizing threads, transactions and tasks | Steven P. Reiss {Steven P. Reiss Dblprxstevenpreiss}; Suman Karumuri {Suman Karumuri Dblpgcxhfeh}
+Opportunities for concurrent dynamic analysis with explicit inter-core communication | Jungwoo Ha {Jungwoo Ha Dblpggxigh}; Stephen P. Crago {Stephen P. Crago Dblpjhxdibj}
+Extracting compiler provenance from program binaries | Nathan E. Rosenblum {Nathan E. Rosenblum Dblpejxceha}; Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller}; Xiaojin Zhu {Xiaojin Zhu Dblpzxxiaojinzhu}
+Packrat parsers can handle practical grammars in mostly constant space | Kota Mizushima {Kota Mizushima Dblpdhxibgg}; Atusi Maeda {Atusi Maeda Dblpgixjec}; Yoshinori Yamaguchi {Yoshinori Yamaguchi Dblpfgxegga}
+Interprocedural induction variable analysis based on interprocedural SSA form IR | Silvian Calman {Silvian Calman Dblpjgxfie}; Jianwen Zhu {Jianwen Zhu Dblpzxjianwenzhu}
+Property-aware program sampling | Harish Narayanappa {Harish Narayanappa Dblphexggfj}; Mukul S. Bansal {Mukul S. Bansal Dblpecxbggi}; Hridesh Rajan {Hridesh Rajan Dblprxhrideshrajan}
+Coherent dependence clusters | Syed S. Islam {Syed S. Islam Dblphaxfchb}; Jens Krinke {Jens Krinke Dblpkxjenskrinke}; David W. Binkley {David W. Binkley Dblpbxdavidbinkley}; Mark Harman {Mark Harman Dblphxmarkharman}
+Towards a unified fault-detection benchmark | Suzanna Schmeelk {Suzanna Schmeelk Dblpghxibfb}
+Null dereference analysis in practice | Nathaniel Ayewah {Nathaniel Ayewah Dblpiexcdgc}; William W. Pugh {William W. Pugh Dblppxwilliampugh}
+Expect the unexpected: error code mismatches between documentation and the real world | Cindy Rubio-González {Cindy Rubio-González Dblpgjxejf}; Ben Liblit {Ben Liblit Dblplxbenliblit}
+Learning universal probabilistic models for fault localization | Min Feng {Min Feng Dblpaexdhjjyb}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}

@@ -1,0 +1,172 @@
+# One row per programme item of PASTE. Read by tools/import_items.py.
+year	kind	title	people	source
+1998	session	Organizers		https://dblp.org/db/conf/paste/
+1998	talk	Organizing committee	Thomas Ball [organizer]#296/1574-1;Frank Tip [organizer]#32/524;A. Michael Berman [organizer]#29/2385	https://dblp.org/db/conf/paste/
+1998	session	Papers		https://dblp.org/db/conf/paste/
+1998	paper	Concept Analysis - A New Framework for Program Understanding	Gregor Snelting#s/GregorSnelting	https://dblp.org/db/conf/paste/
+1998	paper	Experiments with Combined Analysis for Pointer Aliasing	Sean Zhang#75/155;Barbara G. Ryder#r/BarbaraGRyder;William Landi#92/1701	https://dblp.org/db/conf/paste/
+1998	paper	OPTVIEW: A New Approach for Examining Optimized Code	Caroline Tice#53/4695;Susan L. Graham#31/6647	https://dblp.org/db/conf/paste/
+1998	paper	Detecting Memory Errors via Static Pointer Analysis (Preliminary Experience)	Nurit Dor#72/5710;Michael Rodeh#99/2864;Shmuel Sagiv#s/SSagiv	https://dblp.org/db/conf/paste/
+1998	paper	Static Slicing of Threaded Programs	Jens Krinke#k/JensKrinke	https://dblp.org/db/conf/paste/
+1998	paper	Recovering Software Architecture from Multiple Source Code Analyses	Melissa P. Chase#24/2328;Steven M. Christey#31/50;David R. Harris#13/3472-1;Alexander S. Yeh#12/2469	https://dblp.org/db/conf/paste/
+1998	paper	Efficient Composite Data Flow Analysis Applied to Concurrent Programs	Gleb Naumovich#38/5297;Lori A. Clarke#c/LoriAClarke;Leon J. Osterweil#o/LJOsterweil	https://dblp.org/db/conf/paste/
+1998	paper	Software Visualization in the Desert Environment	Steven P. Reiss#r/StevenPReiss	https://dblp.org/db/conf/paste/
+1998	paper	A Lightweight Architecture for Program Execution Monitoring	Clinton L. Jeffery#j/ClintonLJeffery;Wenyi Zhou#35/483;Kevin Templer#83/2090;Michael Brazell#93/1911	https://dblp.org/db/conf/paste/
+1998	paper	Visualizing the Performance of Higher-Order Programs	Oscar Waddell#99/4824;J. Michael Ashley#29/6921	https://dblp.org/db/conf/paste/
+1998	paper	An Empirical Investigation of Program Spectra	Mary Jean Harrold#h/MaryJeanHarrold;Gregg Rothermel#25/6796;Rui Wu#10/2678;Liu Yi#46/3050	https://dblp.org/db/conf/paste/
+1999	session	Organizers		https://dblp.org/db/conf/paste/
+1999	talk	Organizing committee	William G. Griswold [organizer]#g/WilliamGGriswold;Susan Horwitz [organizer]#h/SusanHorwitz	https://dblp.org/db/conf/paste/
+1999	session	Papers		https://dblp.org/db/conf/paste/
+1999	paper	Identifying Procedural Structure in Cobol Programs	John Field#72/4043;G. Ramalingam#r/GRamalingam	https://dblp.org/db/conf/paste/
+1999	paper	Efficient Coverage Testing Using Global Dominator Graphs	Hira Agrawal#88/3873	https://dblp.org/db/conf/paste/
+1999	paper	Efficient and Precise Modeling of Exceptions for the Analysis of Java Programs	Jong-Deok Choi#87/1459;David Grove#65/2846;Michael Hind#40/6652;Vivek Sarkar#s/VivekSarkar	https://dblp.org/db/conf/paste/
+1999	paper	Safety Analysis of Hawk in Flight Monitor	Liz Whiting#52/289;Mike Hill#28/224	https://dblp.org/db/conf/paste/
+1999	paper	Equivalence Analysis: A General Technique to Improve the Efficiency of Data-flow Analyses in the Presence of Pointers	Donglin Liang#93/6867;Mary Jean Harrold#h/MaryJeanHarrold	https://dblp.org/db/conf/paste/
+1999	paper	Inter-Class Def-Use Analysis with Partial Class Representations	Amie L. Souter#78/6801;Lori L. Pollock#p/LLPollock;Dixie Hisley#56/1534	https://dblp.org/db/conf/paste/
+1999	paper	Using Partial Order Techniques to Improve Performance of Data Flow Analysis Based Verification	Gleb Naumovich#38/5297;Lori A. Clarke#c/LoriAClarke;Jamieson M. Cobleigh#c/JMCobleigh	https://dblp.org/db/conf/paste/
+1999	paper	Physical Type Checking for C	Satish Chandra#c/SatishChandra;Thomas W. Reps#r/TWReps	https://dblp.org/db/conf/paste/
+1999	paper	New Type Signatures for Legacy Fortran Subroutines	Nicky Williams Preston#30/6039	https://dblp.org/db/conf/paste/
+1999	paper	Query by Outlines: A New Paradigm to Help Manage Programs	Francoise Balmas#03/5214	https://dblp.org/db/conf/paste/
+1999	paper	GIDTS: A Graphical Programming Environment for Prolog	Gabriella Kókai#48/818;Jörg Nilson#90/4083;Christian Niss#27/602	https://dblp.org/db/conf/paste/
+1999	paper	Benefits of a Data Flow-Aware Programming Environment	Christoph Steindl#26/4588	https://dblp.org/db/conf/paste/
+2001	session	Organizers		https://dblp.org/db/conf/paste/
+2001	talk	Organizing committee	John Field [organizer]#72/4043;Gregor Snelting [organizer]#s/GregorSnelting	https://dblp.org/db/conf/paste/
+2001	session	Papers		https://dblp.org/db/conf/paste/
+2001	paper	Making slicing practical: the final mile (Abstract)	William G. Griswold#g/WilliamGGriswold	https://dblp.org/db/conf/paste/
+2001	paper	An overview of BLOOM	Steven P. Reiss#r/StevenPReiss	https://dblp.org/db/conf/paste/
+2001	paper	Evaluating explicitly context-sensitive program slicing	Gagan Agrawal#a/GAgrawal;Liang Guo#52/2803	https://dblp.org/db/conf/paste/
+2001	paper	Contextual def-use associations for object aggregation	Amie L. Souter#78/6801;Lori L. Pollock#p/LLPollock	https://dblp.org/db/conf/paste/
+2001	paper	Type-based analysis and applications	Jens Palsberg#p/JPalsberg	https://dblp.org/db/conf/paste/
+2001	paper	vEC: virtual energy counters	Ismail Kadayif#49/3168;T. Chinoda#78/217;Mahmut T. Kandemir#k/MahmutTKandemir;Narayanan Vijaykrishnan#v/NarayananVijaykrishnan;Mary Jane Irwin#i/MaryJaneIrwin;Anand Sivasubramaniam#72/3356	https://dblp.org/db/conf/paste/
+2001	paper	Array resizing for scientific code debugging, maintenance and reuse	Corinne Ancourt#40/4624;Thi Viet Nga Nguyen#118/1921-1	https://dblp.org/db/conf/paste/
+2001	paper	Static validation of dynamically generated HTML	Claus Brabrand#61/6274;Anders Møller#55/6739;Michael I. Schwartzbach#s/MichaelISchwartzbach	https://dblp.org/db/conf/paste/
+2001	paper	Change impact analysis for object-oriented programs	Barbara G. Ryder#r/BarbaraGRyder;Frank Tip#32/524	https://dblp.org/db/conf/paste/
+2001	paper	Pointer analysis: haven't we solved this problem yet?	Michael Hind#40/6652	https://dblp.org/db/conf/paste/
+2001	paper	Program analysis for safety guarantees in a Java virtual machine written in Java	Jan-Willem Maessen#80/2537;Vivek Sarkar#s/VivekSarkar;David Grove#65/2846	https://dblp.org/db/conf/paste/
+2001	paper	Dynamic points-to sets: a comparison with static analyses and potential applications in program understanding and optimization	Markus Mock#03/5001;Manuvir Das#d/ManuvirDas;Craig Chambers#c/CraigChambers;Susan J. Eggers#e/SJEggers	https://dblp.org/db/conf/paste/
+2001	paper	Extending and evaluating flow-insenstitive and context-insensitive points-to analyses for Java	Donglin Liang#93/6867;Maikel Pennings#65/5086;Mary Jean Harrold#h/MaryJeanHarrold	https://dblp.org/db/conf/paste/
+2001	paper	Economics of software verification	Gerard J. Holzmann#h/GerardJHolzmann	https://dblp.org/db/conf/paste/
+2001	paper	What is a class invariant?	Adam Brooks Webber#93/4892	https://dblp.org/db/conf/paste/
+2001	paper	Detecting race conditions in large programs	Cormac Flanagan#f/CormacFlanagan;Stephen N. Freund#93/2065	https://dblp.org/db/conf/paste/
+2001	paper	Bebop: a path-sensitive interprocedural dataflow engine	Thomas Ball#296/1574-1;Sriram K. Rajamani#r/SriramKRajamani	https://dblp.org/db/conf/paste/
+2002	session	Organizers		https://dblp.org/db/conf/paste/
+2002	talk	Organizing committee	Matthew B. Dwyer [organizer]#d/MatthewBDwyer;Jens Palsberg [organizer]#p/JPalsberg	https://dblp.org/db/conf/paste/
+2002	session	Papers		https://dblp.org/db/conf/paste/
+2002	paper	Longitudinal program analysis	David Notkin#n/DavidNotkin	https://dblp.org/db/conf/paste/
+2002	paper	Monitoring deployed software using software tomography	James F. Bowring#63/4863;Alessandro Orso#35/805;Mary Jean Harrold#h/MaryJeanHarrold	https://dblp.org/db/conf/paste/
+2002	paper	Recompilation for debugging support in a JIT-compiler	Mustafa M. Tikir#21/236;Jeffrey K. Hollingsworth#h/JeffreyKHollingsworth;Guei-Yuan Lueh#14/6629	https://dblp.org/db/conf/paste/
+2002	paper	Instruction-level reverse execution for debugging	Tankut Akgul#27/3004;Vincent John Mooney#m/VincentJohnMooneyIII	https://dblp.org/db/conf/paste/
+2002	paper	Analysis issues for cyclone	J. Gregory Morrisett#m/JGMorrisett	https://dblp.org/db/conf/paste/
+2002	paper	STEP: a framework for the efficient encoding of general trace data	Rhodes Brown#29/3869;Karel Driesen#58/6725;David Eng#42/6674;Laurie J. Hendren#h/LaurieJHendren;John Jorgensen#21/4351;Clark Verbrugge#v/ClarkVerbrugge;Qin Wang#35/1647-2	https://dblp.org/db/conf/paste/
+2002	paper	Selective path profiling	Taweesup Apiwattanapong#48/3196;Mary Jean Harrold#h/MaryJeanHarrold	https://dblp.org/db/conf/paste/
+2002	paper	Combining static and dynamic data in code visualization	David Eng#42/6674	https://dblp.org/db/conf/paste/
+2002	paper	How to write system-specific, static checkers in metal	Benjamin Chelf#28/2333;Dawson R. Engler#e/DREngler;Seth Hallem#97/6437	https://dblp.org/db/conf/paste/
+2002	paper	Using the observer design pattern for implementation of data flow analyses	Gleb Naumovich#38/5297	https://dblp.org/db/conf/paste/
+2002	paper	Flow equations as a generic programming tool for manipulation of attributed graphs	John Howard Eli Fiskio-Lasseter#60/5201;Michal Young#07/2946	https://dblp.org/db/conf/paste/
+2002	paper	The code of many colors: relating threads to code and shared state	Dean F. Sutherland#20/5993;Aaron Greenhouse#01/3863;William L. Scherlis#s/WilliamLScherlis	https://dblp.org/db/conf/paste/
+2004	session	Organizers		https://dblp.org/db/conf/paste/
+2004	talk	Organizing committee	Cormac Flanagan [organizer]#f/CormacFlanagan;Andreas Zeller [organizer]#z/AndreasZeller	https://dblp.org/db/conf/paste/
+2004	session	Papers		https://dblp.org/db/conf/paste/
+2004	paper	Invited Talk: JML framed!	Gary T. Leavens#66/2755	https://dblp.org/db/conf/paste/
+2004	paper	Resolving and applying constraint queries on context-sensitive analyses	James R. Ezick#63/6733	https://dblp.org/db/conf/paste/
+2004	paper	Validation of assembler programs for DSPs: a static analyzer	Matthieu Martel#82/3734	https://dblp.org/db/conf/paste/
+2004	paper	Evaluating the imprecision of static analysis	Atanas Rountev#83/1412;Scott Kagan#34/4974;Michael Gibas#35/4039	https://dblp.org/db/conf/paste/
+2004	paper	An improved slicer for Java	Christian Hammer#h/ChristianHammer1;Gregor Snelting#s/GregorSnelting	https://dblp.org/db/conf/paste/
+2004	paper	Dynamically inferring temporal properties	Jinlin Yang#68/5556;David Evans#e/DavidEvans	https://dblp.org/db/conf/paste/
+2004	paper	The design and implementation of FIT: a flexible instrumentation toolkit	Bruno De Bus#06/5042;Dominique Chanet#17/5114;Bjorn De Sutter#80/5111;Ludo Van Put#72/3224;Koen De Bosschere#b/KoenraadDeBosschere	https://dblp.org/db/conf/paste/
+2004	paper	Invited Talk Static and dynamic analysis: synergy and duality	Michael D. Ernst#e/MDErnst	https://dblp.org/db/conf/paste/
+2004	paper	Invited Talk: "Model checking" software with VeriSoft	Patrice Godefroid#20/1639	https://dblp.org/db/conf/paste/
+2004	paper	Efficient field-sensitive pointer analysis for C	David J. Pearce#p/DavidJPearce;Paul H. J. Kelly#60/732;Chris Hankin#h/ChrisHankin	https://dblp.org/db/conf/paste/
+2004	paper	Importance of heap specialization in pointer analysis	Erik M. Nystrom#21/3146;Hong-Seok Kim#88/526;Wen-mei W. Hwu#03/4630	https://dblp.org/db/conf/paste/
+2004	paper	Mock object creation for test factoring	David Saff#68/4490;Michael D. Ernst#e/MDErnst	https://dblp.org/db/conf/paste/
+2004	paper	Elided conditionals	Manos Renieris#00/1334;Sébastien Chan-Tin#45/5022;Steven P. Reiss#r/StevenPReiss	https://dblp.org/db/conf/paste/
+2005	session	Organizers		https://dblp.org/db/conf/paste/
+2005	talk	Organizing committee	Michael D. Ernst [organizer]#e/MDErnst;Thomas P. Jensen [organizer]#69/4418	https://dblp.org/db/conf/paste/
+2005	session	Papers		https://dblp.org/db/conf/paste/
+2005	paper	PASTE at Microsoft	Manuvir Das#d/ManuvirDas	https://dblp.org/db/conf/paste/
+2005	paper	An empirical framework for comparing effectiveness of testing and property-based formal analysis	Jeremy S. Bradbury#42/932;James R. Cordy#c/JamesRCordy;Jürgen Dingel#20/3440	https://dblp.org/db/conf/paste/
+2005	paper	Evaluating the impact of context-sensitivity on Andersen's algorithm for Java programs	Donglin Liang#93/6867;Maikel Pennings#65/5086;Mary Jean Harrold#h/MaryJeanHarrold	https://dblp.org/db/conf/paste/
+2005	paper	Evaluating and tuning a static analysis to find null pointer bugs	David Hovemeyer#86/3901;Jaime Spacco#67/379;William W. Pugh#p/WilliamPugh	https://dblp.org/db/conf/paste/
+2005	paper	Link-time static analysis for efficient separate compilation of object-oriented languages	Jean Privat#82/742;Roland Ducournau#09/4308	https://dblp.org/db/conf/paste/
+2005	paper	Low overhead program monitoring and profiling	Naveen Kumar#78/2996-2;Bruce R. Childers#00/91;Mary Lou Soffa#s/MaryLouSoffa	https://dblp.org/db/conf/paste/
+2005	paper	A concept analysis inspired greedy algorithm for test suite minimization	Sriraman Tallam#40/6567;Neelam Gupta#91/5563	https://dblp.org/db/conf/paste/
+2005	paper	MonDe: safe updating through monitored deployment of new component versions	Jonathan E. Cook#52/4021;Alessandro Orso#35/805	https://dblp.org/db/conf/paste/
+2005	paper	Making distributed systems secure with program analysis and transformation	Andrew C. Myers#m/AndrewCMyers	https://dblp.org/db/conf/paste/
+2005	paper	Invariants and state in testing and formal methods	Dick Hamlet#98/6064	https://dblp.org/db/conf/paste/
+2005	paper	Symbolic path simulation in path-sensitive dataflow analysis	Hari Hampapuram#36/5513;Yue Yang#54/6179;Manuvir Das#d/ManuvirDas	https://dblp.org/db/conf/paste/
+2005	paper	SableSpMT: a software framework for analysing speculative multithreading in Java	Christopher J. F. Pickett#85/3214;Clark Verbrugge#v/ClarkVerbrugge	https://dblp.org/db/conf/paste/
+2005	paper	Representation-independent program analysis	Michelle Mills Strout#06/29;John M. Mellor-Crummey#m/JMMellorCrummey;Paul D. Hovland#79/3143	https://dblp.org/db/conf/paste/
+2005	paper	LANCET: a nifty code editing tool	Ludo Van Put#72/3224;Bjorn De Sutter#80/5111;Matias Madou#46/5706;Bruno De Bus#06/5042;Dominique Chanet#17/5114;Kristof Smits#58/5450;Koen De Bosschere#b/KoenraadDeBosschere	https://dblp.org/db/conf/paste/
+2005	paper	Weakest-precondition of unstructured programs	Michael Barnett#69/2517-1;K. Rustan M. Leino#l/KRMLeino	https://dblp.org/db/conf/paste/
+2005	paper	String analysis for x86 binaries	Mihai Christodorescu#64/4993;Nicholas Kidd#12/1884;Wen-Han Goh#11/4549	https://dblp.org/db/conf/paste/
+2005	paper	Static control-flow analysis for reverse engineering of UML sequence diagrams	Atanas Rountev#83/1412;Olga Volgin#69/1576;Miriam Reddoch#26/983	https://dblp.org/db/conf/paste/
+2005	paper	Generalizing symbolic execution to library classes	Sarfraz Khurshid#k/SarfrazKhurshid;Yuk Lai Suen#85/2019	https://dblp.org/db/conf/paste/
+2005	paper	Automatically generating refactorings to support API evolution	Jeff H. Perkins#24/972	https://dblp.org/db/conf/paste/
+2007	session	Organizers		https://dblp.org/db/conf/paste/
+2007	talk	Organizing committee	Manuvir Das [organizer]#d/ManuvirDas;Dan Grossman [organizer]#g/DanGrossman	https://dblp.org/db/conf/paste/
+2007	session	Papers		https://dblp.org/db/conf/paste/
+2007	paper	Evaluating static analysis defect warnings on production software	Nathaniel Ayewah#84/2362;William W. Pugh#p/WilliamPugh;J. David Morgenthaler#31/4906;John Penix#84/3141;YuQian Zhou#12/118	https://dblp.org/db/conf/paste/
+2007	paper	Finding more null pointer bugs, but not too many	David Hovemeyer#86/3901;William W. Pugh#p/WilliamPugh	https://dblp.org/db/conf/paste/
+2007	paper	Introducing natural language program analysis	Lori L. Pollock#p/LLPollock;K. Vijay-Shanker#60/6019;David C. Shepherd#153/5343;Emily Hill#64/5315-1;Zachary P. Fry#80/4948;Kishen Maloor#67/1357	https://dblp.org/db/conf/paste/
+2007	paper	Interstatement must aliases for data dependence analysis of heap locations	Ju Qian#43/6161;Baowen Xu#46/5742;Hongbo Min#92/6619	https://dblp.org/db/conf/paste/
+2007	paper	Light context-sensitive points-to analysis for java	Ana L. Milanova#252/3794	https://dblp.org/db/conf/paste/
+2007	paper	Heap analysis in the presence of collection libraries	Mark Marron#88/1390;Darko Stefanovic#s/DarkoStefanovic;Manuel V. Hermenegildo#h/ManuelVHermenegildo;Deepak Kapur#k/DeepakKapur	https://dblp.org/db/conf/paste/
+2007	paper	Comparing call graphs	Ondrej Lhoták#05/469	https://dblp.org/db/conf/paste/
+2007	paper	An overview of the saturn project	Alex Aiken#a/AAiken;Suhabe Bugrara#69/5474;Isil Dillig#85/3688;Thomas Dillig#26/6661;Brian Hackett#32/2230;Peter Hawkins#89/1170	https://dblp.org/db/conf/paste/
+2007	paper	Case study: supplementing program analysis with natural language analysis to improve a reverse engineering task	David C. Shepherd#153/5343;Lori L. Pollock#p/LLPollock;K. Vijay-Shanker#60/6019	https://dblp.org/db/conf/paste/
+2007	paper	Discovering accurate interclass test dependences	Weilei Zhang#12/2289;Barbara G. Ryder#r/BarbaraGRyder	https://dblp.org/db/conf/paste/
+2007	paper	Refining buffer overflow detection via demand-driven path-sensitive analysis	Wei Le#76/5788;Mary Lou Soffa#s/MaryLouSoffa	https://dblp.org/db/conf/paste/
+2007	paper	AWE: improving software analysis through modular integration of static and dynamic analyses	Ruben E. Brown#70/2187	https://dblp.org/db/conf/paste/
+2007	paper	Dynamic purity analysis for java programs	Haiying Xu#34/449;Christopher J. F. Pickett#85/3214;Clark Verbrugge#v/ClarkVerbrugge	https://dblp.org/db/conf/paste/
+2007	paper	Improving software quality with static analysis	Jeffrey S. Foster#18/2050;Michael W. Hicks#h/MichaelWHicks;William W. Pugh#p/WilliamPugh	https://dblp.org/db/conf/paste/
+2007	paper	Enforcing and validating user-defined programming disciplines	Brian Chin#30/6363;Daniel Marino#92/5876;Shane Markstrum#84/1899;Todd D. Millstein#93/4679	https://dblp.org/db/conf/paste/
+2008	session	Organizers		https://dblp.org/db/conf/paste/
+2008	talk	Organizing committee	Shriram Krishnamurthi [organizer]#k/SKrishnamurthi;Michal Young [organizer]#07/2946	https://dblp.org/db/conf/paste/
+2008	session	Papers		https://dblp.org/db/conf/paste/
+2008	paper	Program analysis for compiler validation	Anna Zaks#z/AnnaZaks;Amir Pnueli#p/AmirPnueli	https://dblp.org/db/conf/paste/
+2008	paper	Java memory model aware software validation	Arnab De#57/3936;Abhik Roychoudhury#04/5884;Deepak D'Souza#97/4727	https://dblp.org/db/conf/paste/
+2008	paper	Elyze: enabling safe parallelism in event-driven servers	Kiran Pamnany#10/1565;John Jannotti#92/6868	https://dblp.org/db/conf/paste/
+2008	paper	A field study in static extraction of runtime architectures	Marwan Abi-Antoun#42/2612;Jonathan Aldrich#67/6837	https://dblp.org/db/conf/paste/
+2008	paper	Specification mining of symbolic scenario-based models	David Lo#89/6793-1;Shahar Maoz#m/ShaharMaoz	https://dblp.org/db/conf/paste/
+2008	paper	A non-null annotation inferencer for Java bytecode	Laurent Hubert#66/1130	https://dblp.org/db/conf/paste/
+2008	paper	Sharing analysis of arrays, collections, and recursive structures	Mark Marron#88/1390;Mario Méndez-Lojo#m/MarioMendezLojo;Manuel V. Hermenegildo#h/ManuelVHermenegildo;Darko Stefanovic#s/DarkoStefanovic;Deepak Kapur#k/DeepakKapur	https://dblp.org/db/conf/paste/
+2008	paper	Static analysis for inference of explicit information flow	Yin Liu#10/3416;Ana L. Milanova#252/3794	https://dblp.org/db/conf/paste/
+2008	paper	Path projection for user-centered static analysis tools	Yit Phang Khoo#13/365;Jeffrey S. Foster#18/2050;Michael Hicks#h/MichaelWHicks;Vibha Sazawal#s/VibhaSazawal	https://dblp.org/db/conf/paste/
+2008	paper	Addressing common crosscutting problems with Arcum	Macneil Shonle#49/5747;William G. Griswold#g/WilliamGGriswold;Sorin Lerner#11/3644	https://dblp.org/db/conf/paste/
+2008	paper	XFindBugs: eXtended FindBugs for AspectJ	Haihao Shen#83/4358;Sai Zhang#15/3963-1;Jianjun Zhao#71/6948-1;Jianhong Fang#82/4843;Shiyuan Yao#65/2286	https://dblp.org/db/conf/paste/
+2008	paper	Effective identification of failure-inducing changes: a hybrid approach	Sai Zhang#15/3963-1;Yu Lin#74/2577;Zhongxian Gu#32/3857;Jianjun Zhao#71/6948-1	https://dblp.org/db/conf/paste/
+2008	paper	Towards a more efficient static software change impact analysis method	Mohammad-Amin Jashki#80/3668;Reza Zafarani#93/909;Ebrahim Bagheri#25/806	https://dblp.org/db/conf/paste/
+2010	session	Organizers		https://dblp.org/db/conf/paste/
+2010	talk	Organizing committee	Sorin Lerner [organizer]#11/3644;Atanas Rountev [organizer]#83/1412	https://dblp.org/db/conf/paste/
+2010	session	Papers		https://dblp.org/db/conf/paste/
+2010	paper	The RoadRunner dynamic analysis framework for concurrent programs	Cormac Flanagan#f/CormacFlanagan;Stephen N. Freund#93/2065	https://dblp.org/db/conf/paste/
+2010	paper	Visualizing threads, transactions and tasks	Steven P. Reiss#r/StevenPReiss;Suman Karumuri#62/7547	https://dblp.org/db/conf/paste/
+2010	paper	Opportunities for concurrent dynamic analysis with explicit inter-core communication	Jungwoo Ha#66/867;Stephen P. Crago#97/3819	https://dblp.org/db/conf/paste/
+2010	paper	Extracting compiler provenance from program binaries	Nathan E. Rosenblum#49/2470;Barton P. Miller#m/BartonPMiller;Xiaojin Zhu#z/XiaojinZhu	https://dblp.org/db/conf/paste/
+2010	paper	Packrat parsers can handle practical grammars in mostly constant space	Kota Mizushima#37/8166;Atusi Maeda#68/942;Yoshinori Yamaguchi#56/4660	https://dblp.org/db/conf/paste/
+2010	paper	Interprocedural induction variable analysis based on interprocedural SSA form IR	Silvian Calman#96/584;Jianwen Zhu#z/JianwenZhu	https://dblp.org/db/conf/paste/
+2010	paper	Property-aware program sampling	Harish Narayanappa#74/6659;Mukul S. Bansal#42/1668;Hridesh Rajan#r/HrideshRajan	https://dblp.org/db/conf/paste/
+2010	paper	Coherent dependence clusters	Syed S. Islam#70/5271;Jens Krinke#k/JensKrinke;David W. Binkley#b/DavidBinkley;Mark Harman#h/MarkHarman	https://dblp.org/db/conf/paste/
+2010	paper	Towards a unified fault-detection benchmark	Suzanna Schmeelk#67/8151	https://dblp.org/db/conf/paste/
+2010	paper	Null dereference analysis in practice	Nathaniel Ayewah#84/2362;William W. Pugh#p/WilliamPugh	https://dblp.org/db/conf/paste/
+2010	paper	Expect the unexpected: error code mismatches between documentation and the real world	Cindy Rubio-González#69/495;Ben Liblit#l/BenLiblit	https://dblp.org/db/conf/paste/
+2010	paper	Learning universal probabilistic models for fault localization	Min Feng#04/3799-1;Rajiv Gupta#g/RajivGupta	https://dblp.org/db/conf/paste/
+2011	session	Organizers		https://dblp.org/db/conf/paste/
+2011	talk	Organizing committee	Jeff Foster [organizer]#69/5016;Lori L. Pollock [organizer]#p/LLPollock	https://dblp.org/db/conf/paste/
+2011	session	Papers		https://dblp.org/db/conf/paste/
+2011	paper	Labeling library functions in stripped binaries	Emily R. Jacobson#06/10928;Nathan E. Rosenblum#49/2470;Barton P. Miller#m/BartonPMiller	https://dblp.org/db/conf/paste/
+2011	paper	Anywhere, any-time binary instrumentation	Andrew R. Bernat#60/388;Barton P. Miller#m/BartonPMiller	https://dblp.org/db/conf/paste/
+2011	paper	Towards systematic, comprehensive trace generation for behavioral pattern detection through symbolic execution	Markus von Detten#10/2711	https://dblp.org/db/conf/paste/
+2011	paper	An evaluation of change-based coverage criteria	Marc Fisher II#14/2172;Jan Wloka#22/6164;Frank Tip#32/524;Barbara G. Ryder#r/BarbaraGRyder;Alexander Luchansky#58/11407	https://dblp.org/db/conf/paste/
+2011	paper	Locating failure-inducing environment changes	Dawei Qi#72/7252;Minh Ngoc Ngo#63/182;Tao Sun#74/3590;Abhik Roychoudhury#04/5884	https://dblp.org/db/conf/paste/
+2011	paper	Assessing modularity via usage changes	Yana Momchilova Mileva#28/8376;Andreas Zeller#z/AndreasZeller	https://dblp.org/db/conf/paste/
+2013	session	Organizers		https://dblp.org/db/conf/paste/
+2013	talk	Organizing committee	Stephen N. Freund [organizer]#93/2065;Corina S. Pasareanu [organizer]#03/4368	https://dblp.org/db/conf/paste/
+2013	session	Papers		https://dblp.org/db/conf/paste/
+2013	paper	Automated inference of atomic sets for safe concurrent execution	Peter Dinges#58/11504;Minas Charalambides#25/7118;Gul Agha#a/GulAAgha	https://dblp.org/db/conf/paste/
+2013	paper	A comprehensive toolchain for workload characterization across JVM languages	Aibek Sarimbekov#69/10322;Andreas Sewe#40/1275;Stephen Kell#04/480;Yudi Zheng#70/11135;Walter Binder#05/3695;Lubomír Bulej#20/848;Danilo Ansaloni#16/993	https://dblp.org/db/conf/paste/
+2013	paper	ShadowData: shadowing heap objects in Java	Matej Vitásek#123/5584;Walter Binder#05/3695;Matthias Hauswirth#h/MatthiasHauswirth	https://dblp.org/db/conf/paste/
+2013	paper	Automatically mining program build information via signature matching	Charng-Da Lu#126/4611	https://dblp.org/db/conf/paste/
+2013	paper	Exploring program phases for statistical bug localization	Varun Modi#139/1455;Subhajit Roy#95/621;Sanjeev K. Aggarwal#59/1891	https://dblp.org/db/conf/paste/
+2013	paper	A proper performance evaluation system that summarizes code placement effects	Masahiro Yasugi#67/1170;Yuki Matsuda#98/4288-6;Tomoharu Ugawa#88/2771	https://dblp.org/db/conf/paste/
+2013	paper	Increasing human-tool interaction via the web	Thomas Ball#296/1574-1;Peli de Halleux#37/3407;Nikhil Swamy#11/5568;Daan Leijen#l/DaanLeijen	https://dblp.org/db/conf/paste/

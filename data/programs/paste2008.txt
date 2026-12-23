@@ -1,0 +1,19 @@
+# PASTE 2008 (8th PASTE), held with FSE 2008
+# source: https://dblp.org/db/conf/paste/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Shriram Krishnamurthi {Shriram Krishnamurthi Dblpkxskrishnamurthi} [organizer]; Michal Young {Michal Young Dblpahxcjeg} [organizer]
+@session Papers | 
+Program analysis for compiler validation | Anna Zaks {Anna Zaks Dblpzxannazaks}; Amir Pnueli {Amir Pnueli Dblppxamirpnueli}
+Java memory model aware software validation | Arnab De {Arnab De Dblpfhxdjdg}; Abhik Roychoudhury {Abhik Roychoudhury Dblpaexfiie}; Deepak D'Souza {Deepak D'Souza Dblpjhxehch}
+Elyze: enabling safe parallelism in event-driven servers | Kiran Pamnany {Kiran Pamnany Dblpbaxbfgf}; John Jannotti {John Jannotti Dblpjcxgigi}
+A field study in static extraction of runtime architectures | Marwan Abi-Antoun {Marwan Abi-Antoun Dblpecxcgbc}; Jonathan Aldrich {Jonathan Aldrich Dblpghxgidh}
+Specification mining of symbolic scenario-based models | David Lo {David Lo Dblpijxghjdyb}; Shahar Maoz {Shahar Maoz Dblpmxshaharmaoz}
+A non-null annotation inferencer for Java bytecode | Laurent Hubert {Laurent Hubert Dblpggxbbda}
+Sharing analysis of arrays, collections, and recursive structures | Mark Marron {Mark Marron Dblpiixbdja}; Mario Méndez-Lojo {Mario Méndez-Lojo Dblpmxmariomendezlojo}; Manuel V. Hermenegildo {Manuel V. Hermenegildo Dblphxmanuelvhermenegildo}; Darko Stefanovic {Darko Stefanovic Dblpsxdarkostefanovic}; Deepak Kapur {Deepak Kapur Dblpkxdeepakkapur}
+Static analysis for inference of explicit information flow | Yin Liu {Yin Liu Dblpbaxdebg}; Ana L. Milanova {Ana L. Milanova Dblpcfcxdhje}
+Path projection for user-centered static analysis tools | Yit Phang Khoo {Yit Phang Khoo Dblpbdxdgf}; Jeffrey S. Foster {Jeffrey S. Foster Dblpbixcafa}; Michael Hicks {Michael Hicks Dblphxmichaelwhicks}; Vibha Sazawal {Vibha Sazawal Dblpsxvibhasazawal}
+Addressing common crosscutting problems with Arcum | Macneil Shonle {Macneil Shonle Dblpejxfheh}; William G. Griswold {William G. Griswold Dblpgxwilliamggriswold}; Sorin Lerner {Sorin Lerner Dblpbbxdgee}
+XFindBugs: eXtended FindBugs for AspectJ | Haihao Shen {Haihao Shen Dblpidxedfi}; Sai Zhang {Sai Zhang Dblpbfxdjgdyb}; Jianjun Zhao {Jianjun Zhao Dblphbxgjeiyb}; Jianhong Fang {Jianhong Fang Dblpicxeied}; Shiyuan Yao {Shiyuan Yao Dblpgfxccig}
+Effective identification of failure-inducing changes: a hybrid approach | Sai Zhang {Sai Zhang Dblpbfxdjgdyb}; Yu Lin {Yu Lin Dblphexcfhh}; Zhongxian Gu {Zhongxian Gu Dblpdcxdifh}; Jianjun Zhao {Jianjun Zhao Dblphbxgjeiyb}
+Towards a more efficient static software change impact analysis method | Mohammad-Amin Jashki {Mohammad-Amin Jashki Dblpiaxdggi}; Reza Zafarani {Reza Zafarani Dblpjdxjaj}; Ebrahim Bagheri {Ebrahim Bagheri Dblpcfxiag}

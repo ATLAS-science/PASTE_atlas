@@ -1,0 +1,18 @@
+# PASTE 2002, held with FSE 2002
+# source: https://dblp.org/db/conf/paste/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Matthew B. Dwyer {Matthew B. Dwyer Dblpdxmatthewbdwyer} [organizer]; Jens Palsberg {Jens Palsberg Dblppxjpalsberg} [organizer]
+@session Papers | 
+Longitudinal program analysis | David Notkin {David Notkin Dblpnxdavidnotkin}
+Monitoring deployed software using software tomography | James F. Bowring {James F. Bowring Dblpgdxeigd}; Alessandro Orso {Alessandro Orso Dblpdfxiaf}; Mary Jean Harrold {Mary Jean Harrold Dblphxmaryjeanharrold}
+Recompilation for debugging support in a JIT-compiler | Mustafa M. Tikir {Mustafa M. Tikir Dblpcbxcdg}; Jeffrey K. Hollingsworth {Jeffrey K. Hollingsworth Dblphxjeffreykhollingsworth}; Guei-Yuan Lueh {Guei-Yuan Lueh Dblpbexggcj}
+Instruction-level reverse execution for debugging | Tankut Akgul {Tankut Akgul Dblpchxdaae}; Vincent John Mooney {Vincent John Mooney Dblpmxvincentjohnmooneyiii}
+Analysis issues for cyclone | J. Gregory Morrisett {J. Gregory Morrisett Dblpmxjgmorrisett}
+STEP: a framework for the efficient encoding of general trace data | Rhodes Brown {Rhodes Brown Dblpcjxdigj}; Karel Driesen {Karel Driesen Dblpfixghcf}; David Eng {David Eng Dblpecxgghe}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}; John Jorgensen {John Jorgensen Dblpcbxedfb}; Clark Verbrugge {Clark Verbrugge Dblpvxclarkverbrugge}; Qin Wang {Qin Wang Dblpdfxbgehyc}
+Selective path profiling | Taweesup Apiwattanapong {Taweesup Apiwattanapong Dblpeixdbjg}; Mary Jean Harrold {Mary Jean Harrold Dblphxmaryjeanharrold}
+Combining static and dynamic data in code visualization | David Eng {David Eng Dblpecxgghe}
+How to write system-specific, static checkers in metal | Benjamin Chelf {Benjamin Chelf Dblpcixcddd}; Dawson R. Engler {Dawson R. Engler Dblpexdrengler}; Seth Hallem {Seth Hallem Dblpjhxgedh}
+Using the observer design pattern for implementation of data flow analyses | Gleb Naumovich {Gleb Naumovich Dblpdixfcjh}
+Flow equations as a generic programming tool for manipulation of attributed graphs | John Howard Eli Fiskio-Lasseter {John Howard Eli Fiskio-Lasseter Dblpgaxfcab}; Michal Young {Michal Young Dblpahxcjeg}
+The code of many colors: relating threads to code and shared state | Dean F. Sutherland {Dean F. Sutherland Dblpcaxfjjd}; Aaron Greenhouse {Aaron Greenhouse Dblpabxdigd}; William L. Scherlis {William L. Scherlis Dblpsxwilliamlscherlis}

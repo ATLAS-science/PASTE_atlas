@@ -1,0 +1,21 @@
+# PASTE 2007 (7th PASTE), held with PLDI 2007
+# source: https://dblp.org/db/conf/paste/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Manuvir Das {Manuvir Das Dblpdxmanuvirdas} [organizer]; Dan Grossman {Dan Grossman Dblpgxdangrossman} [organizer]
+@session Papers | 
+Evaluating static analysis defect warnings on production software | Nathaniel Ayewah {Nathaniel Ayewah Dblpiexcdgc}; William W. Pugh {William W. Pugh Dblppxwilliampugh}; J. David Morgenthaler {J. David Morgenthaler Dblpdbxejag}; John Penix {John Penix Dblpiexdbeb}; YuQian Zhou {YuQian Zhou Dblpbcxbbi}
+Finding more null pointer bugs, but not too many | David Hovemeyer {David Hovemeyer Dblpigxdjab}; William W. Pugh {William W. Pugh Dblppxwilliampugh}
+Introducing natural language program analysis | Lori L. Pollock {Lori L. Pollock Dblppxllpollock}; K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}; David C. Shepherd {David C. Shepherd Dblpbfdxfded}; Emily Hill {Emily Hill Dblpgexfdbfyb}; Zachary P. Fry {Zachary P. Fry Dblpiaxejei}; Kishen Maloor {Kishen Maloor Dblpghxbdfh}
+Interstatement must aliases for data dependence analysis of heap locations | Ju Qian {Ju Qian Dblpedxgbgb}; Baowen Xu {Baowen Xu Dblpegxfhec}; Hongbo Min {Hongbo Min Dblpjcxggbj}
+Light context-sensitive points-to analysis for java | Ana L. Milanova {Ana L. Milanova Dblpcfcxdhje}
+Heap analysis in the presence of collection libraries | Mark Marron {Mark Marron Dblpiixbdja}; Darko Stefanovic {Darko Stefanovic Dblpsxdarkostefanovic}; Manuel V. Hermenegildo {Manuel V. Hermenegildo Dblphxmanuelvhermenegildo}; Deepak Kapur {Deepak Kapur Dblpkxdeepakkapur}
+Comparing call graphs | Ondrej Lhoták {Ondrej Lhoták Dblpafxegj}
+An overview of the saturn project | Alex Aiken {Alex Aiken Dblpaxaaiken}; Suhabe Bugrara {Suhabe Bugrara Dblpgjxfehe}; Isil Dillig {Isil Dillig Dblpifxdgii}; Thomas Dillig {Thomas Dillig Dblpcgxgggb}; Brian Hackett {Brian Hackett Dblpdcxccda}; Peter Hawkins {Peter Hawkins Dblpijxbbha}
+Case study: supplementing program analysis with natural language analysis to improve a reverse engineering task | David C. Shepherd {David C. Shepherd Dblpbfdxfded}; Lori L. Pollock {Lori L. Pollock Dblppxllpollock}; K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}
+Discovering accurate interclass test dependences | Weilei Zhang {Weilei Zhang Dblpbcxccij}; Barbara G. Ryder {Barbara G. Ryder Dblprxbarbaragryder}
+Refining buffer overflow detection via demand-driven path-sensitive analysis | Wei Le {Wei Le Dblphgxfhii}; Mary Lou Soffa {Mary Lou Soffa Dblpsxmarylousoffa}
+AWE: improving software analysis through modular integration of static and dynamic analyses | Ruben E. Brown {Ruben E. Brown Dblphaxcbih}
+Dynamic purity analysis for java programs | Haiying Xu {Haiying Xu Dblpdexeej}; Christopher J. F. Pickett {Christopher J. F. Pickett Dblpifxdcbe}; Clark Verbrugge {Clark Verbrugge Dblpvxclarkverbrugge}
+Improving software quality with static analysis | Jeffrey S. Foster {Jeffrey S. Foster Dblpbixcafa}; Michael W. Hicks {Michael Hicks Dblphxmichaelwhicks}; William W. Pugh {William W. Pugh Dblppxwilliampugh}
+Enforcing and validating user-defined programming disciplines | Brian Chin {Brian Chin Dblpdaxgdgd}; Daniel Marino {Daniel Marino Dblpjcxfihg}; Shane Markstrum {Shane Markstrum Dblpiexbijj}; Todd D. Millstein {Todd D. Millstein Dblpjdxeghj}
